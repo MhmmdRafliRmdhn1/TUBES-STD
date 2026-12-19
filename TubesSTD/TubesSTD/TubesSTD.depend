@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1797664469 source:d:\telkom\materi pembelajaran\tp stukdat\tubesstd\bst.cpp
+	"bst.h"
+
+1797664470 d:\telkom\materi pembelajaran\tp stukdat\tubesstd\bst.h
+	"mll.h"
+
+1797664468 d:\telkom\materi pembelajaran\tp stukdat\tubesstd\mll.h
+	<iostream>
+	<string>
+
+1797664467 source:d:\telkom\materi pembelajaran\tp stukdat\tubesstd\mll.cpp
+	"mll.h"
+
+1797671835 source:c:\users\mhmmd\downloads\tubesstd\tubesstd\bst.cpp
+	"bst.h"
+
+1797671835 c:\users\mhmmd\downloads\tubesstd\tubesstd\bst.h
+	"mll.h"
+
+1797671835 c:\users\mhmmd\downloads\tubesstd\tubesstd\mll.h
+	<iostream>
+	<string>
+
+1797671835 source:c:\users\mhmmd\downloads\tubesstd\tubesstd\main.cpp
+	"mll.h"
+	"bst.h"
+
+1797671835 source:c:\users\mhmmd\downloads\tubesstd\tubesstd\mll.cpp
+	"mll.h"
+
