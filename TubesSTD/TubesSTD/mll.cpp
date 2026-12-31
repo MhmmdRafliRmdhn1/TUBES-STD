@@ -1,6 +1,6 @@
 #include "mll.h" // memanggil deklarasi struct dan prototipe
 
-// Membuat list klub kosong: first dan last diisi nullptr (Modul 6)
+// Membuat list klub kosong: first dan last diisi nullptr
 void createListKlub(ListKlub &L) {
     L.first = nullptr; // belum ada klub pertama
     L.last = nullptr;  // belum ada klub terakhir
@@ -11,9 +11,10 @@ bool isEmptyKlub(ListKlub L) {
     return L.first == nullptr && L.last == nullptr;
 }
 
-// Skuad kosong jika firstPemain milik klub bernilai nullptr (Modul 10)
+// Skuad kosong jika firstPemain milik klub bernilai nullptr
 bool isEmptyPemain(adrKlub k) {
     return k->firstPemain == nullptr;
+
 }
 
 // Alokasi node klub baru (seperti allocate di Modul 4)
@@ -39,7 +40,7 @@ adrPemain createElemenPemain(Pemain data) {
     return p;                    // kembalikan alamat node
 }
 
-// Insert last pada doubly linked list klub (Modul 6)
+// Insert last pada doubly linked list klub
 void addKlub(ListKlub &L, adrKlub p) {
     if (isEmptyKlub(L)) {    // jika list masih kosong
         L.first = p;         // klub ini jadi yang pertama
@@ -186,7 +187,7 @@ void hitungPerPosisi(adrKlub k) {
 
 // FUNGSIONAL 3: total nilai pasar seluruh pemain dalam satu klub
 long long totalValuasi(adrKlub k) {
-    long long total = 0;                    // penampung hasil jumlah (mirip sumStack Modul 7)
+    long long total = 0;                    // penampung hasil jumlah
     adrPemain p = k->firstPemain;           // mulai dari pemain pertama
     while (p != nullptr) {                  // telusuri seluruh skuad
         total = total + p->info.nilaiPasar; // jumlahkan nilai pasar
